@@ -1,0 +1,6 @@
+# Скопируйте этот файл в config.txt и укажите свои данные.
+# api_id и api_hash можно получить на https://my.telegram.org (API development tools).
+
+API_ID = 123456  # Ваш api_id
+API_HASH = "your_api_hash_here"  # Ваш api_hash
+BASE_DOWNLOAD_DIR = "~/Downloads/Telegram/Pictures"  # Базовая папка для сохранения
